@@ -10,6 +10,7 @@ In this topic you will learn how to get started with Steam. Here are the feature
 ## What is Shotcut and what is it used for?
 Shotcut is a free and open-source, cross-platform video, audio, and image editing program for FreeBSD, Linux, macOS and Windows. Started in 2011 by Dan Dennedy, Shotcut is developed on the MLT Multimedia Framework, in development since 2004 by the same author.
 
+
  
 
 
