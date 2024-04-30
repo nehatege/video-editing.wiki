@@ -14,6 +14,12 @@ Shotcut is a free and open-source, cross-platform video, audio, and image editin
 
 ### How to Open File?
 **Prerequisites**
+
 As a shotcut user must install shotcut app into the system
+1. Open the shotcut software
+2. Click on File and select open file
+3. Choose the required audio, video file
+4. Select the file and click open
+5. Now you are ready to edit a file.
 
 
