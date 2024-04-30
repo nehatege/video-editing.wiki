@@ -13,13 +13,30 @@ Shotcut is a free and open-source, cross-platform video, audio, and image editin
 ![](https://github.com/nehatege/video-editing/blob/main/Shotcut-18.11.18.png)
 
 ### How to Open File?
-**Prerequisites**
-
+**Prerequisites**-
 As a shotcut user must install shotcut app into the system
 1. Open the shotcut software
 2. Click on File and select open file
 3. Choose the required audio, video file
 4. Select the file and click open
-5. Now you are ready to edit a file.
+5. Now user is ready to edit file.
 
+#### How to track operation?
+**Prerequisites**-
+ Video, Audio File should be opened
+1. Open the Time-Line Menu, select track operation
+2. Select the required task from drop down menu
+3. **Add Audio/ Add Video track-** User can add one or more than one audio/video track
+4. **Insert/Remove Track**- User can Insert a track in middle of two tracks or can remove them
+5. **Move track Up/Down**- One can easily select the track , Cut(ctrl+X) the clips. Scroll and select the another track, then Paste (ctrl+V) the clip
+6. **Show-Hide/Lock-Unlock/Mute-Unmute**-These features help user to show or hide the track, lock or unlock track for privacy purpose and also 
+                                                mute or unmute the tracks.
 
+##### How to track Height?
+1. Open the Time-Line Menu, select track operation
+2. Select the required task from drop down menu
+3. Make track shorter- It will help to reduce the height of the track.
+4. Make track taller- This will increase the height of the track.
+5. Reset track height- It will reset the height back to preious height.
+
+######  
