@@ -1,12 +1,13 @@
-# A beginner guide on using the Shotcut platform.
-In this topic you will learn how to get started with Steam. Here are the features this guide is going to cover:
+___ A beginner guide on using the Shotcut platform.___
+
+**In this topic you will learn how to get started with Steam. Here are the features this guide is going to cover:**
 
 1. [What is shotcut?](#What-is-shotcut-?) 
 2. [How to open file?](#How-to-open-file-?)
 3. [How to track operation?](#How-to-track-operation-?)
 4. [How to track height?](#How-to-track-height-?)
 5. [How to do track selection?](#How-to-do-track-selection-?)
-6. [How to edit track?](How-to-edit-track-?)
+6. [How to edit track?](#How-to-edit-track-?)
 
 # What is Shotcut and what is it used for?
 Shotcut is a free and open-source, cross-platform video, audio, and image editing program for FreeBSD, Linux, macOS and Windows. Started in 2011 by Dan Dennedy, Shotcut is developed on the MLT Multimedia Framework, in development since 2004 by the same author.
@@ -47,12 +48,22 @@ As a shotcut user must install shotcut app into the system
 3. Select Above/Below/Under playhead- This helps to shift the track accordingly.
 4. Set Current Track Above/Below- It will adjust the position of the current track.
 
-
 ###### How to edit track?  
 **Prerequisites**- Time-line menu: select track operation.
-1.Paste/Append/Overwrite/Replace- This function helps to add/edit new clip .
-2.Record Audio- This feature helps you to record new audio.
-3.Trim Clip In/Out- This Feature can add / remove a particular clip from the video.
-4.Nudge Forward/Backward-This will help to move clip slight forward and backward.
-5.Ripple clip In/Out-This feature edit a small clip in sequence while simultaneously adjusting all other clips 
-6.Split Track/All Track at Playhead- It helps to select the clip and trim it by spliting the clips.    
+1. Paste/Append/Overwrite/Replace- This function helps to add/edit new clip .
+2. Record Audio- This feature helps you to record new audio.
+3. Trim Clip In/Out- This Feature can add / remove a particular clip from the video.
+4. Nudge Forward/Backward-This will help to move clip slight forward and backward.
+5. Ripple clip In/Out-This feature edit a small clip in sequence while simultaneously adjusting all other clips 
+6. Split Track/All Track at Playhead- It helps to select the clip and trim it by splitting the clips.    
+
+
+
+
+
+
+
+
+
+
+
