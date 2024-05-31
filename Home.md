@@ -7,6 +7,7 @@ In this topic you will learn how to get started with Steam. Here are the feature
 4. [How to track height?](#How-to-track-height-?)
 5. [How to do track selection?](#How-to-do-track-selection-?)
 6. [How to edit track?](How-to-edit-track-?)
+
 ## What is Shotcut and what is it used for?
 Shotcut is a free and open-source, cross-platform video, audio, and image editing program for FreeBSD, Linux, macOS and Windows. Started in 2011 by Dan Dennedy, Shotcut is developed on the MLT Multimedia Framework, in development since 2004 by the same author.
 
@@ -39,4 +40,13 @@ As a shotcut user must install shotcut app into the system
 4. Make track taller- This will increase the height of the track.
 5. Reset track height- It will reset the height back to preious height.
 
-######  
+###### How to do track selection?
+**Prerequisites**-  Time-line menu: select track operation
+1. Select All/None- It will select-deselect the tracks.
+2. Select Next/previous clip-This helps to select a particular clip of the track.
+3. Select Above/Below/Under playhead- This helps to shift the track accordingly.
+4. Set Current Track Above/Below- It will adjust the position of the current track.
+
+ How to edit track?  
+**Prerequisites**- Time-line menu: select track operation.
+1.
