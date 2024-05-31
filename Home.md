@@ -8,12 +8,12 @@ In this topic you will learn how to get started with Steam. Here are the feature
 5. [How to do track selection?](#How-to-do-track-selection-?)
 6. [How to edit track?](How-to-edit-track-?)
 
-## What is Shotcut and what is it used for?
+# What is Shotcut and what is it used for?
 Shotcut is a free and open-source, cross-platform video, audio, and image editing program for FreeBSD, Linux, macOS and Windows. Started in 2011 by Dan Dennedy, Shotcut is developed on the MLT Multimedia Framework, in development since 2004 by the same author.
 
 ![](https://github.com/nehatege/video-editing/blob/main/Shotcut-18.11.18.png)
 
-### How to Open File?
+## How to Open File?
 **Prerequisites**-
 As a shotcut user must install shotcut app into the system
 1. Open the shotcut software
@@ -22,7 +22,7 @@ As a shotcut user must install shotcut app into the system
 4. Select the file and click open
 5. Now user is ready to edit file.
 
-#### How to track operation?
+### How to track operation?
 **Prerequisites**-
  Video, Audio File should be opened
 1. Open the Time-Line Menu, select track operation
@@ -33,20 +33,26 @@ As a shotcut user must install shotcut app into the system
 6. **Show-Hide/Lock-Unlock/Mute-Unmute**-These features help user to show or hide the track, lock or unlock track for privacy purpose and also 
                                                 mute or unmute the tracks.
 
-##### How to track Height?
+#### How to track Height?
 1. Open the Time-Line Menu, select track operation
 2. Select the required task from drop down menu
 3. Make track shorter- It will help to reduce the height of the track.
 4. Make track taller- This will increase the height of the track.
 5. Reset track height- It will reset the height back to preious height.
 
-###### How to do track selection?
+##### **How to do track selection?**
 **Prerequisites**-  Time-line menu: select track operation
 1. Select All/None- It will select-deselect the tracks.
 2. Select Next/previous clip-This helps to select a particular clip of the track.
 3. Select Above/Below/Under playhead- This helps to shift the track accordingly.
 4. Set Current Track Above/Below- It will adjust the position of the current track.
 
- How to edit track?  
+
+###### How to edit track?  
 **Prerequisites**- Time-line menu: select track operation.
-1.
+1.Paste/Append/Overwrite/Replace- This function helps to add/edit new clip .
+2.Record Audio- This feature helps you to record new audio.
+3.Trim Clip In/Out- This Feature can add / remove a particular clip from the video.
+4.Nudge Forward/Backward-This will help to move clip slight forward and backward.
+5.Ripple clip In/Out-This feature edit a small clip in sequence while simultaneously adjusting all other clips 
+6.Split Track/All Track at Playhead- It helps to select the clip and trim it by spliting the clips.    
