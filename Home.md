@@ -23,6 +23,8 @@ As a shotcut user must install shotcut app into the system
 4. Select the file and click open
 5. Now user is ready to edit file.
 
+![](https://github.com/nehatege/video-editing/blob/main/tempsnip1.2.png)
+
 ### How to track operation?
 **Prerequisites**-
  Video, Audio File should be opened
