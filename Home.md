@@ -32,9 +32,9 @@ As a shotcut user must install shotcut app into the system
 3. **Add Audio/ Add Video track-** User can add one or more than one audio/video track
 4. **Insert/Remove Track**- User can Insert a track in middle of two tracks or can remove them
 5. **Move track Up/Down**- One can easily select the track , Cut(ctrl+X) the clips. Scroll and select the another track, then Paste (ctrl+V) the clip
-6. **Show-Hide/Lock-Unlock/Mute-Unmute**-These features help user to show or hide the track, lock or unlock track for privacy purpose and also 
-                                                mute or unmute the tracks.
-![]
+6. **Show-Hide/Lock-Unlock/Mute-Unmute**-These features help user to show or hide the track, lock or unlock track for privacy purpose and also mute or unmute the tracks.
+
+![](https://github.com/nehatege/video-editing/blob/main/tempsnip2.png)
 
 #### How to track Height?
 1. Open the Time-Line Menu, select track operation
