@@ -54,7 +54,7 @@ As a shotcut user must install shotcut app into the system
 
 ![](https://github.com/nehatege/video-editing/blob/main/tempsnip4.png)
 
-###### How to edit track?  
+###### **How to edit track?  **
 **Prerequisites**- Time-line menu: select track operation.
 1. Paste/Append/Overwrite/Replace- This function helps to add/edit new clip .
 2. Record Audio- This feature helps you to record new audio.
