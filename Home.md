@@ -52,6 +52,8 @@ As a shotcut user must install shotcut app into the system
 3. Select Above/Below/Under playhead- This helps to shift the track accordingly.
 4. Set Current Track Above/Below- It will adjust the position of the current track.
 
+![](https://github.com/nehatege/video-editing/blob/main/tempsnip4.png)
+
 ###### How to edit track?  
 **Prerequisites**- Time-line menu: select track operation.
 1. Paste/Append/Overwrite/Replace- This function helps to add/edit new clip .
