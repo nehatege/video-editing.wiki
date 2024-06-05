@@ -12,7 +12,7 @@ ___ A beginner guide on using the Shotcut platform.___
 # What is Shotcut and what is it used for?
 Shotcut is a free and open-source, cross-platform video, audio, and image editing program for FreeBSD, Linux, macOS and Windows. Started in 2011 by Dan Dennedy, Shotcut is developed on the MLT Multimedia Framework, in development since 2004 by the same author.
 
-![]    
+![](https://github.com/nehatege/video-editing/blob/main/Shotcut-18.11.18.png)    
 ## How to Open File?
 **Prerequisites**-
 As a shotcut user must install shotcut app into the system
