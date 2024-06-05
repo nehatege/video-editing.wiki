@@ -43,6 +43,8 @@ As a shotcut user must install shotcut app into the system
 4. Make track taller- This will increase the height of the track.
 5. Reset track height- It will reset the height back to preious height.
 
+![](https://github.com/nehatege/video-editing/blob/main/tempsnip3.png)
+
 ##### **How to do track selection?**
 **Prerequisites**-  Time-line menu: select track operation
 1. Select All/None- It will select-deselect the tracks.
