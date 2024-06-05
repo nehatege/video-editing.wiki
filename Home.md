@@ -61,7 +61,9 @@ As a shotcut user must install shotcut app into the system
 3. Trim Clip In/Out- This Feature can add / remove a particular clip from the video.
 4. Nudge Forward/Backward-This will help to move clip slight forward and backward.
 5. Ripple clip In/Out-This feature edit a small clip in sequence while simultaneously adjusting all other clips 
-6. Split Track/All Track at Playhead- It helps to select the clip and trim it by splitting the clips.    
+6. Split Track/All Track at Playhead- It helps to select the clip and trim it by splitting the clips.  
+
+![](https://github.com/nehatege/video-editing/blob/main/tempsnip5.png)  
 
 
 
